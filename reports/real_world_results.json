@@ -1,0 +1,246 @@
+{
+    "project": "NEXML Void",
+    "version": "2.0.0b5",
+    "results": [
+        {
+            "dataset": "Breast Cancer",
+            "records": 569,
+            "features": 30,
+            "task": "classification",
+            "algorithm": "LogisticRegression",
+            "metrics": {
+                "accuracy": 0.9736842105263158,
+                "balanced_accuracy": 0.9671052631578947,
+                "f1": 0.9735947712418299,
+                "confusion_matrix": [
+                    [
+                        36,
+                        2
+                    ],
+                    [
+                        1,
+                        75
+                    ]
+                ],
+                "average_precision": 0.9821834992887624,
+                "roc_auc": 0.9851108033240997,
+                "minority_f1": 0.96,
+                "minority_recall": 0.9473684210526315
+            },
+            "execution_seconds": 7.55,
+            "status": "PASSED"
+        },
+        {
+            "dataset": "Diabetes",
+            "records": 442,
+            "features": 10,
+            "task": "regression",
+            "algorithm": "LinearRegression",
+            "metrics": {
+                "mae": 39.937569689584535,
+                "rmse": 49.57051770806141,
+                "r2": 0.511534141747934
+            },
+            "execution_seconds": 3.812,
+            "status": "PASSED"
+        },
+        {
+            "dataset": "Iris",
+            "records": 150,
+            "features": 4,
+            "task": "classification",
+            "algorithm": "LinearDiscriminantAnalysis",
+            "metrics": {
+                "accuracy": 1.0,
+                "balanced_accuracy": 1.0,
+                "f1": 1.0,
+                "confusion_matrix": [
+                    [
+                        8,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        13,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        9
+                    ]
+                ]
+            },
+            "execution_seconds": 4.806,
+            "status": "PASSED"
+        },
+        {
+            "dataset": "Wine",
+            "records": 178,
+            "features": 13,
+            "task": "classification",
+            "algorithm": "LinearDiscriminantAnalysis",
+            "metrics": {
+                "accuracy": 1.0,
+                "balanced_accuracy": 1.0,
+                "f1": 1.0,
+                "confusion_matrix": [
+                    [
+                        12,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        13,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        11
+                    ]
+                ]
+            },
+            "execution_seconds": 5.582,
+            "status": "PASSED"
+        },
+        {
+            "dataset": "Handwritten Digits",
+            "records": 1797,
+            "features": 64,
+            "task": "classification",
+            "algorithm": "SVC",
+            "metrics": {
+                "accuracy": 0.9833333333333333,
+                "balanced_accuracy": 0.9829125138427465,
+                "f1": 0.9832479129941538,
+                "confusion_matrix": [
+                    [
+                        46,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        39,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        27,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        32,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        34,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        29,
+                        1,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        39,
+                        0,
+                        0,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        42,
+                        0,
+                        1
+                    ],
+                    [
+                        0,
+                        0,
+                        1,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        34,
+                        0
+                    ],
+                    [
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        0,
+                        1,
+                        2,
+                        32
+                    ]
+                ]
+            },
+            "execution_seconds": 53.089,
+            "status": "PASSED"
+        }
+    ]
+}

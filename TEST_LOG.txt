@@ -1,0 +1,119 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- /opt/pyvenv/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.5', 'Platform': 'Linux-6.18.64-x86_64-with-glibc2.41', 'Packages': {'pytest': '9.0.2', 'pluggy': '1.6.0'}, 'Plugins': {'anyio': '4.13.0', 'ddtrace': '4.4.0', 'Faker': '40.1.2', 'asyncio': '1.3.0', 'cov': '7.0.0', 'json-report': '1.5.0', 'metadata': '3.1.1'}, 'PLATFORM': 'linux/amd64', 'CI': 'true'}
+rootdir: /mnt/data/nexml-project
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.13.0, ddtrace-4.4.0, Faker-40.1.2, asyncio-1.3.0, cov-7.0.0, json-report-1.5.0, metadata-3.1.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+collecting ... collected 50 items
+
+tests/test_automl.py::test_low_code_workflow PASSED                      [  2%]
+tests/test_leakage_and_metrics.py::test_pca_reconstruction_error_nonzero_on_shifted_data PASSED [  4%]
+tests/test_leakage_and_metrics.py::test_eigenvalue_stability_bounded PASSED [  6%]
+tests/test_leakage_and_metrics.py::test_auto_tuner_avoids_degenerate_zero_lambdas PASSED [  8%]
+tests/test_leakage_and_metrics.py::test_independent_validation_no_perfect_scores PASSED [ 10%]
+tests/test_leakage_and_metrics.py::test_validation_is_independent_flag PASSED [ 12%]
+tests/test_new_features.py::test_metric_validation PASSED                [ 14%]
+tests/test_new_features.py::test_fdr PASSED                              [ 16%]
+tests/test_new_features.py::test_bootstrap_point PASSED                  [ 18%]
+tests/test_new_features.py::test_benchmark PASSED                        [ 20%]
+tests/test_nexml.py::test_spectral_drift_detects_periodic_change PASSED  [ 22%]
+tests/test_nexml.py::test_bayesian_probabilities_sum_to_one PASSED       [ 24%]
+tests/test_nexml.py::test_graph_root_cause_pagerank PASSED               [ 26%]
+tests/test_nexml.py::test_calculus_derivative_and_integral PASSED        [ 28%]
+tests/test_nexml.py::test_pca_reconstruction_error_zero_when_identical PASSED [ 30%]
+tests/test_nexml.py::test_conformal_bootstrap PASSED                     [ 32%]
+tests/test_nexml.py::test_label_noise_detection PASSED                   [ 34%]
+tests/test_nexml.py::test_end_to_end_classification PASSED               [ 36%]
+tests/test_nexml.py::test_spectral_entropy_bounds PASSED                 [ 38%]
+tests/test_preview_fixes.py::test_single_class PASSED                    [ 40%]
+tests/test_preview_fixes.py::test_bad_analysis_inputs PASSED             [ 42%]
+tests/test_preview_fixes.py::test_impossible_group_split PASSED          [ 44%]
+tests/test_preview_fixes.py::test_high_cardinality_and_id PASSED         [ 46%]
+tests/test_record_overlap.py::test_record_overlap_low_cardinality PASSED [ 48%]
+tests/test_regression.py::test_stability_risk_regression_normalized PASSED [ 50%]
+tests/test_regression.py::test_bootstrap_mae_ci PASSED                   [ 52%]
+tests/test_regression.py::test_end_to_end_regression PASSED              [ 54%]
+tests/test_regression.py::test_regression_metric_rmse PASSED             [ 56%]
+tests/test_regression.py::test_recalibrate_skipped_for_regression PASSED [ 58%]
+tests/test_v103_fixes.py::test_auto_tuner_returns_defaults_when_all_gains_negative PASSED [ 60%]
+tests/test_v103_fixes.py::test_eigenvalue_stability_never_exceeds_two PASSED [ 62%]
+tests/test_v103_fixes.py::test_label_cleanup_actually_drops_rows PASSED  [ 64%]
+tests/test_v103_fixes.py::test_segment_specific_handling_creates_segment_model PASSED [ 66%]
+tests/test_v105.py::test_chunked_stability_produces_nonzero_risk PASSED  [ 68%]
+tests/test_v105.py::test_recommended_action_is_single_winner PASSED      [ 70%]
+tests/test_v105.py::test_lambda_source_flag PASSED                       [ 72%]
+tests/test_v105.py::test_recommended_action_property PASSED              [ 74%]
+tests/test_v110.py::test_binary_f1_scores_positive_class PASSED          [ 76%]
+tests/test_v110.py::test_multiclass_and_odd_labels_use_weighted PASSED   [ 78%]
+tests/test_v110.py::test_regression_metrics_untouched PASSED             [ 80%]
+tests/test_v110.py::test_paired_gain_ci_direction PASSED                 [ 82%]
+tests/test_v110.py::test_gain_ci_crossing_zero_blocks_acceptance PASSED  [ 84%]
+tests/test_v110.py::test_label_shift_detection PASSED                    [ 86%]
+tests/test_v110.py::test_noise_detector_flags_confident_disagreements PASSED [ 88%]
+tests/test_v110.py::test_user_config_is_not_mutated PASSED               [ 90%]
+tests/test_v110.py::test_reference_score_only_from_holdout PASSED        [ 92%]
+tests/test_v110.py::test_bounded_metric_risk_not_inflated_by_tiny_baseline PASSED [ 94%]
+tests/test_v110.py::test_paired_risk_penalises_chunks_worse_than_baseline PASSED [ 96%]
+tests/test_v110.py::test_comparison_gain_scale_for_error_metrics PASSED  [ 98%]
+tests/test_v110.py::test_regression_noise_detector_does_not_flag_fixed_fraction PASSED [100%]
+
+=============================== warnings summary ===============================
+tests/test_leakage_and_metrics.py: 2 warnings
+tests/test_nexml.py: 1 warning
+tests/test_record_overlap.py: 2 warnings
+tests/test_regression.py: 3 warnings
+tests/test_v105.py: 3 warnings
+tests/test_v110.py: 3 warnings
+  /mnt/data/nexml-project/nexml/core/engine.py:242: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+    drift_table = pd.concat([num_drift, cat_drift], ignore_index=True)
+
+tests/test_nexml.py::test_end_to_end_classification
+tests/test_regression.py::test_end_to_end_regression
+  /mnt/data/nexml-project/nexml/core/engine.py:135: UserWarning: No validation_data provided; splitting recent data into independent training and validation rows.
+    (retrain_X, val_X, removed, safe_validation, validation_reason, baseline_metric, baseline_ci, baseline_on_reference, baseline_on_training, lambda_source, validation_list) = self._validate_recovery(new_data, new_target, recent_labeled_data, recent_labeled_target, validation_data, validation_target, candidate_actions, overlap_policy, new_ids, recent_ids, validation_ids, cfg, reporter, _record, higher_better, metric_name)
+
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+  /opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+    _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+tests/test_record_overlap.py::test_record_overlap_low_cardinality
+  /mnt/data/nexml-project/nexml/core/engine.py:135: UserWarning: Removed 1 overlapping validation rows
+    (retrain_X, val_X, removed, safe_validation, validation_reason, baseline_metric, baseline_ci, baseline_on_reference, baseline_on_training, lambda_source, validation_list) = self._validate_recovery(new_data, new_target, recent_labeled_data, recent_labeled_target, validation_data, validation_target, candidate_actions, overlap_policy, new_ids, recent_ids, validation_ids, cfg, reporter, _record, higher_better, metric_name)
+
+tests/test_record_overlap.py::test_record_overlap_low_cardinality
+  /mnt/data/nexml-project/nexml/core/engine.py:135: UserWarning: Removed 60 overlapping validation rows
+    (retrain_X, val_X, removed, safe_validation, validation_reason, baseline_metric, baseline_ci, baseline_on_reference, baseline_on_training, lambda_source, validation_list) = self._validate_recovery(new_data, new_target, recent_labeled_data, recent_labeled_target, validation_data, validation_target, candidate_actions, overlap_policy, new_ids, recent_ids, validation_ids, cfg, reporter, _record, higher_better, metric_name)
+
+tests/test_regression.py::test_regression_metric_rmse
+tests/test_regression.py::test_recalibrate_skipped_for_regression
+  /mnt/data/nexml-project/nexml/core/engine.py:135: RuntimeWarning: NEXML stage failed - validation [retrain_recent]: ValueError: Independent recent training data required
+    (retrain_X, val_X, removed, safe_validation, validation_reason, baseline_metric, baseline_ci, baseline_on_reference, baseline_on_training, lambda_source, validation_list) = self._validate_recovery(new_data, new_target, recent_labeled_data, recent_labeled_target, validation_data, validation_target, candidate_actions, overlap_policy, new_ids, recent_ids, validation_ids, cfg, reporter, _record, higher_better, metric_name)
+
+tests/test_v105.py::test_recommended_action_is_single_winner
+tests/test_v105.py::test_lambda_source_flag
+  /mnt/data/nexml-project/nexml/core/engine.py:135: UserWarning: Removed 500 overlapping validation rows
+    (retrain_X, val_X, removed, safe_validation, validation_reason, baseline_metric, baseline_ci, baseline_on_reference, baseline_on_training, lambda_source, validation_list) = self._validate_recovery(new_data, new_target, recent_labeled_data, recent_labeled_target, validation_data, validation_target, candidate_actions, overlap_policy, new_ids, recent_ids, validation_ids, cfg, reporter, _record, higher_better, metric_name)
+
+tests/test_v110.py::test_user_config_is_not_mutated
+  /mnt/data/nexml-project/nexml/core/engine.py:135: UserWarning: Removed 400 overlapping validation rows
+    (retrain_X, val_X, removed, safe_validation, validation_reason, baseline_metric, baseline_ci, baseline_on_reference, baseline_on_training, lambda_source, validation_list) = self._validate_recovery(new_data, new_target, recent_labeled_data, recent_labeled_target, validation_data, validation_target, candidate_actions, overlap_policy, new_ids, recent_ids, validation_ids, cfg, reporter, _record, higher_better, metric_name)
+
+tests/test_v110.py::test_reference_score_only_from_holdout
+tests/test_v110.py::test_reference_score_only_from_holdout
+  /mnt/data/nexml-project/nexml/core/engine.py:135: RuntimeWarning: NEXML stage failed - validation [label_cleanup]: ValueError: Independent recent training data required
+    (retrain_X, val_X, removed, safe_validation, validation_reason, baseline_metric, baseline_ci, baseline_on_reference, baseline_on_training, lambda_source, validation_list) = self._validate_recovery(new_data, new_target, recent_labeled_data, recent_labeled_target, validation_data, validation_target, candidate_actions, overlap_policy, new_ids, recent_ids, validation_ids, cfg, reporter, _record, higher_better, metric_name)
+
+tests/test_v110.py::test_reference_score_only_from_holdout
+tests/test_v110.py::test_reference_score_only_from_holdout
+  /mnt/data/nexml-project/nexml/core/engine.py:135: RuntimeWarning: NEXML stage failed - validation [recalibrate]: ValueError: Independent recent training data required
+    (retrain_X, val_X, removed, safe_validation, validation_reason, baseline_metric, baseline_ci, baseline_on_reference, baseline_on_training, lambda_source, validation_list) = self._validate_recovery(new_data, new_target, recent_labeled_data, recent_labeled_target, validation_data, validation_target, candidate_actions, overlap_policy, new_ids, recent_ids, validation_ids, cfg, reporter, _record, higher_better, metric_name)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 50 passed, 32 warnings in 20.71s =======================

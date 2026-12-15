@@ -1,0 +1,11 @@
+.......                                                                  [100%]
+=============================== warnings summary ===============================
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+tests/test_preview_fixes.py::test_high_cardinality_and_id
+  /opt/pyvenv/lib/python3.13/site-packages/sklearn/metrics/_classification.py:1833: UndefinedMetricWarning: Precision is ill-defined and being set to 0.0 in labels with no predicted samples. Use `zero_division` parameter to control this behavior.
+    _warn_prf(average, modifier, f"{metric.capitalize()} is", result.shape[0])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
